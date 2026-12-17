@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Veille IA - L'Impact De L'Ia Sur La Cybersécurité Des Systèmes Iot (Aiot)</title>
+    <link>https://github.com/Ikar-code/portefolio</link>
+    <description>Veille technologique automatisee sur : l'impact de l'ia sur la cybersécurité des systèmes iot (aiot)</description>
+    <language>fr</language>
+    <lastBuildDate>Thu, 17 Dec 2026 08:09:47 +0000</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+  <item>
+    <title>AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics</title>
+    <link>https://arxiv.org/abs/2612.25217</link>
+    <description>arXiv:2612.25217v1 Announce Type: new 
+Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25217</guid>
+  </item>
+  <item>
+    <title>A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction</title>
+    <link>https://arxiv.org/abs/2612.25198</link>
+    <description>arXiv:2612.25198v1 Announce Type: new 
+Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBen</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25198</guid>
+  </item>
+  <item>
+    <title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
+    <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
+    <description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path tr</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
+  </item>
+  <item>
+    <title>Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views</title>
+    <link>https://arxiv.org/abs/2612.25357</link>
+    <description>arXiv:2612.25357v1 Announce Type: new 
+Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SM</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25357</guid>
+  </item>
+  <item>
+    <title>Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations</title>
+    <link>https://arxiv.org/abs/2612.25373</link>
+    <description>arXiv:2612.25373v1 Announce Type: new 
+Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wild</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25373</guid>
+  </item>
+  <item>
+    <title>Towards Pretraining and Scaling Pure Boolean Language Models</title>
+    <link>https://arxiv.org/abs/2612.25444</link>
+    <description>arXiv:2612.25444v1 Announce Type: new 
+Abstract: Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25444</guid>
+  </item>
+  <item>
+    <title>Model Specializer: An Agentic System to Democratize LLM Fine-Tuning</title>
+    <link>https://arxiv.org/abs/2612.25603</link>
+    <description>arXiv:2612.25603v1 Announce Type: new 
+Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25603</guid>
+  </item>
+  <item>
+    <title>FEAL: The First Exam for Agentic Laboratories</title>
+    <link>https://arxiv.org/abs/2612.25628</link>
+    <description>arXiv:2612.25628v1 Announce Type: new 
+Abstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, a</description>
+    <pubDate>Thu, 17 Dec 2026 08:09:47 +0000</pubDate>
+    <guid isPermaLink="true">https://arxiv.org/abs/2612.25628</guid>
+  </item>
+  </channel>
+</rss>
